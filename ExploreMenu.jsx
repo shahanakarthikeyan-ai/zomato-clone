@@ -1,6 +1,6 @@
 import React, { useContext } from 'react'
 import './ExploreMenu.css'
-import { StoreContext } from '../../Context/StoreContext'
+import { StoreContext } from './StoreContext'
 
 const ExploreMenu = ({category,setCategory}) => {
 
@@ -26,3 +26,5 @@ const ExploreMenu = ({category,setCategory}) => {
 }
 
 export default ExploreMenu
+
+

@@ -1,7 +1,7 @@
 import React, { useContext, useEffect, useState } from 'react'
 import './PlaceOrder.css'
-import { StoreContext } from '../../Context/StoreContext'
-import { assets } from '../../assets/assets';
+import { StoreContext } from './StoreContext'
+import { assets } from './assets/assets';
 import { useNavigate } from 'react-router-dom';
 
 const PlaceOrder = () => {
@@ -80,3 +80,4 @@ const PlaceOrder = () => {
 }
 
 export default PlaceOrder
+

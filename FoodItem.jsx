@@ -1,7 +1,7 @@
 import React, { useContext, useState } from 'react'
 import './FoodItem.css'
-import { assets } from '../../assets/assets'
-import { StoreContext } from '../../Context/StoreContext';
+import { assets } from './assets/assets'
+import { StoreContext } from './StoreContext';
 
 const FoodItem = ({ image, name, price, desc , id }) => {
 
@@ -33,3 +33,5 @@ const FoodItem = ({ image, name, price, desc , id }) => {
 }
 
 export default FoodItem
+
+

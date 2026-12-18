@@ -1,8 +1,8 @@
 import React, { useContext, useState } from 'react'
 import  './Navbar.css'
-import { assets } from '../../assets/assets'
+import { assets } from './assets/assets'
 import { Link } from 'react-router-dom'
-import { StoreContext } from '../../Context/StoreContext'
+import { StoreContext } from './StoreContext'
 
 const Navbar = ({setShowLogin}) => {
 
@@ -31,3 +31,4 @@ const Navbar = ({setShowLogin}) => {
 }
 
 export default Navbar
+
