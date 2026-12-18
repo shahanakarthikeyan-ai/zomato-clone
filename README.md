@@ -1,26 +1,26 @@
-&#x20;<div align="center">
+﻿<div align="center">
 
 
 
-\# 🍅 ZOMATO CLONE
+# ðŸ… ZOMATO CLONE
 
 
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins\&weight=700\&size=28\&pause=1000\&color=E23744\&center=true\&vCenter=true\&width=650\&lines=Discover+Food.+Discover+Happiness.;Your+Favourite+Food%2C+Just+a+Click+Away!;Built+with+React+%26+JavaScript." />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&pause=1000&color=E23744&center=true&vCenter=true&width=650&lines=Discover+Food.+Discover+Happiness.;Your+Favourite+Food%2C+Just+a+Click+Away!;Built+with+React+%26+JavaScript." />
 
 
 
-\*\*A modern food delivery frontend built with React.js.\*\*
+**A modern food delivery frontend built with React.js.**
 
 
 
-!\[React](https://img.shields.io/badge/React-2026-blue?logo=react)
+![React](https://img.shields.io/badge/React-2026-blue?logo=react)
 
-!\[JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript)
 
-!\[CSS3](https://img.shields.io/badge/CSS3-Styling-blue?logo=css3)
+![CSS3](https://img.shields.io/badge/CSS3-Styling-blue?logo=css3)
 
-!\[Vite](https://img.shields.io/badge/Vite-Build-purple?logo=vite)
+![Vite](https://img.shields.io/badge/Vite-Build-purple?logo=vite)
 
 
 
@@ -28,11 +28,11 @@
 
 
 
-\---
+---
 
 
 
-\## 🍽️ About the Project
+## ðŸ½ï¸ About the Project
 
 
 
@@ -40,45 +40,45 @@ Zomato Clone is a food ordering frontend inspired by modern food delivery platfo
 
 
 
-\## ✨ Features
+## âœ¨ Features
 
 
 
-\- Browse food categories.
+- Browse food categories.
 
-\- Explore food items.
+- Explore food items.
 
-\- Add and remove items from cart.
+- Add and remove items from cart.
 
-\- Calculate cart totals.
+- Calculate cart totals.
 
-\- Navigate through ordering pages.
+- Navigate through ordering pages.
 
-\- React component-based interface.
-
-
-
-\## 🛠️ Tech Stack
+- React component-based interface.
 
 
 
-\- React.js
-
-\- JavaScript
-
-\- CSS3
-
-\- Vite
-
-\- React Router
+## ðŸ› ï¸ Tech Stack
 
 
 
-\## 🚀 Getting Started
+- React.js
+
+- JavaScript
+
+- CSS3
+
+- Vite
+
+- React Router
 
 
 
-\*\*1. Clone the repository\*\*
+## ðŸš€ Getting Started
+
+
+
+**1. Clone the repository**
 
 
 
@@ -90,7 +90,7 @@ git clone https://github.com/shahanakarthikeyan-ai/zomato-clone.git
 
 
 
-\*\*2. Install dependencies\*\*
+**2. Install dependencies**
 
 
 
@@ -102,7 +102,7 @@ npm install
 
 
 
-\*\*3. Start the application\*\*
+**3. Start the application**
 
 
 
@@ -114,7 +114,7 @@ npm run dev
 
 
 
-\*\*4. Build for production\*\*
+**4. Build for production**
 
 
 
@@ -126,7 +126,7 @@ npm run build
 
 
 
-\## 📌 Project Status
+## ðŸ“Œ Project Status
 
 
 
@@ -134,23 +134,23 @@ This is a frontend demonstration project. Food images currently use placeholders
 
 
 
-\## 👩‍💻 Developer
+## ðŸ‘©â€ðŸ’» Developer
 
 
 
-\*\*Shahana Karthikeyan\*\*
+**Shahana Karthikeyan**
 
 
 
-B.Tech – Artificial Intelligence and Data Science
+B.Tech â€“ Artificial Intelligence and Data Science
 
 
 
-\[GitHub](https://github.com/shahanakarthikeyan-ai) | \[LinkedIn](https://linkedin.com/in/shahana-k-7ba7aa2b)
+[GitHub](https://github.com/shahanakarthikeyan-ai) | [LinkedIn](https://linkedin.com/in/shahana-k-7ba7aa2b)
 
 
 
-\---
+---
 
 
 
@@ -158,13 +158,15 @@ B.Tech – Artificial Intelligence and Data Science
 
 
 
-\### ⭐ If you like this project, give it a star!
+### â­ If you like this project, give it a star!
 
 
 
-\*\*Made with ❤️ using React.js\*\*
+**Made with â¤ï¸ using React.js**
 
 
 
 </div>
+
+
 
